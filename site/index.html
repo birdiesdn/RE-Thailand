@@ -290,15 +290,15 @@
     <p class="eyebrow">RE-Thailand · Acquisition Register</p>
     <h1>Bangkok Land Watch</h1>
     <p class="meta">
-      <strong id="count-all">52</strong> plots + 1 zone watch tracked ·
-      last swept <strong>26 October 2026</strong> ·
+      <strong id="count-all">59</strong> plots + 1 zone watch tracked ·
+      last swept <strong>16 November 2026</strong> ·
       refreshes every Monday 09:00 Bangkok time
     </p>
   </header>
 
   <div class="stats">
-    <div class="stat"><div class="k">Plots on register</div><div class="v">52</div><div class="s">across 4 corridor types, plus the Ramkhamhaeng zone watch</div></div>
-    <div class="stat"><div class="k">Median asking / m²</div><div class="v">฿30,000</div><div class="s">priced plots only (39 of 52)</div></div>
+    <div class="stat"><div class="k">Plots on register</div><div class="v">59</div><div class="s">across 4 corridor types, plus the Ramkhamhaeng zone watch</div></div>
+    <div class="stat"><div class="k">Median asking / m²</div><div class="v">฿31,761</div><div class="s">priced plots only (46 of 59)</div></div>
     <div class="stat"><div class="k">Asking range</div><div class="v">฿3.28M – ฿3.36B</div><div class="s">Min Buri → Wireless Road</div></div>
     <div class="stat"><div class="k">Cheapest per m²</div><div class="v">฿1,488</div><div class="s">Prachasamran Rd, Nong Chok (21-3-35 rai)</div></div>
   </div>
@@ -378,9 +378,9 @@ const PLOTS = [
     area: "2-2-17.5 rai · 4,070 m²", perimeter: "≈ 255 m (est.)",
     catchment: "cbd", tier: "ultra",
     transport: "BTS Phrom Phong ≈ 700 m (est.); dual soi access from Sukhumvit 47 & 49",
-    posted: "First seen 9 Jul 2026 (portal hides post date)",
+    posted: "First seen 9 Jul 2026 · re-sighted 2 Nov 2026",
     competitors: "Phrom Phong luxury condo cluster — AP, Sansiri and Japanese-JV towers; the densest ultra-luxury competition in Bangkok.",
-    detail: "Flagship-scale freehold plot in the Japanese-expat / Thai HNW heart of Sukhumvit. Two street entrances ease construction logistics and podium design.",
+    detail: "Flagship-scale freehold plot in the Japanese-expat / Thai HNW heart of Sukhumvit. Two street entrances ease construction logistics and podium design. Watch item: a Sukhumvit 47 listing now quotes ฿1,350,000/sq.wah, 17% above the ฿1.15M this plot has asked since July. No size was published alongside it, so it may be this parcel re-priced or a different, smaller one on the same soi — worth establishing which before using the old figure as a comparable.",
     source: { label: "Livinginsider land search", url: "https://www.livinginsider.com/searchword_en/Land/Buysell/1/property-listing-land-for-sale.html" }
   },
   {
@@ -545,7 +545,7 @@ const PLOTS = [
     transport: "Watcharaphon / Sukhaphiban 5 area; MRT Pink Line along Ram Inthra nearby",
     posted: "First seen 13 Jul 2026 (weekly sweep)",
     competitors: "Townhome and detached-house brands active around Watcharaphon's retail cluster.",
-    detail: "Mid-size plot in an established family zone with strong community retail. Suits 2–4 detached houses or a small townhome row.",
+    detail: "Mid-size plot in an established family zone with strong community retail. Suits 2–4 detached houses or a small townhome row. Watch item: the Tha Raeng district median is ฿56,028/sq.wah, while this plot asks ฿130,000/sq.wah — 2.3× its own district's midpoint. Either the parcel is materially better than the median listing, or the ask is stretched.",
     source: { label: "FazWaz Bangkok land", url: "https://www.fazwaz.com/land-for-sale/thailand/bangkok" }
   },
   {
@@ -945,6 +945,83 @@ const PLOTS = [
     source: { label: "Hipflat Bangkok land", url: "https://www.hipflat.com/land-for-sale/bangkok" }
   },
   {
+    name: "Nong Chok 2-rai plot", district: "Nong Chok (far east)",
+    price: "฿6.5M", priceSub: "฿8,125/sq.wah · ฿2,031/m²", perM2: 2031,
+    area: "2 rai · 800 sq.wah · 3,200 m²", perimeter: "≈ 226 m (est.)",
+    catchment: "outer", tier: "entry",
+    transport: "Road-based far-east Nong Chok; well beyond the Pink Line Min Buri terminus",
+    posted: "First seen 2 Nov 2026 (weekly sweep)",
+    competitors: "Land-bankers rather than developers; almost no active residential building this far out.",
+    detail: "Second Nong Chok plot and second-cheapest per m² on the register. At ฿6.5M for two full rai it is a far smaller commitment than the 21-rai site tracked at ฿1,488/m² — a way to take a position in the same long-hold thesis without ฿52M of capital at risk.",
+    source: { label: "Hipflat Bangkok land", url: "https://www.hipflat.com/land-for-sale/bangkok" }
+  },
+  {
+    name: "Ekkamai plot", district: "Watthana (Ekkamai)",
+    price: "฿180,000/sq.wah", priceSub: "฿45,000/m² · size on request", perM2: 45000,
+    area: "Size on request", perimeter: "— (pending size)",
+    catchment: "mid", tier: "ultra",
+    transport: "Ekkamai; BTS Ekkamai on the Sukhumvit line",
+    posted: "First seen 2 Nov 2026 (weekly sweep)",
+    competitors: "Ekkamai's luxury low-rise and boutique condo cluster — the same set competing in Thong Lo.",
+    detail: "Rate-only listing. At ฿45,000/m² it asks barely a quarter of the Thong Lo rate (฿162,500/m²) one BTS stop away, which is a wider gap than those two neighbourhoods usually trade at. Size unknown, so the total is open — but the rate alone makes it worth a call.",
+    source: { label: "Hipflat Bangkok land", url: "https://www.hipflat.com/land-for-sale/bangkok" }
+  },
+  {
+    name: "Ramindra 65 estate site", district: "Bang Khen (Ram Inthra)",
+    price: "฿1.083B", priceSub: "฿200,000/sq.wah · ฿50,000/m²", perM2: 50000,
+    area: "≈ 13.5 rai · 5,414 sq.wah · 21,656 m²", perimeter: "≈ 589 m (est.)",
+    catchment: "east", tier: "high",
+    transport: "Ram Inthra Soi 65; MRT Pink Line runs the length of Ram Inthra",
+    posted: "First seen 16 Nov 2026 (weekly sweep)",
+    competitors: "SC Asset's 95E1 and the Pink Line townhome cluster; parcels this size rarely come up intact here.",
+    detail: "Second-largest site on the register at 21,656 m², and the largest with a price inside Bangkok proper. Asks ฿200,000/sq.wah against the ฿130,000/sq.wah the Tha Raeng plot asks a few kilometres away — a premium for contiguous scale on a rail corridor. Masterplan territory.",
+    source: { label: "Thailand-Property land", url: "https://www.thailand-property.com/land-for-sale?sort=max_price&page=2" }
+  },
+  {
+    name: "Bang Bo estate site", district: "Bang Bo, Samut Prakan (SE metro)",
+    price: "฿295.82M", priceSub: "฿27,500/sq.wah · ฿6,875/m²", perM2: 6875,
+    area: "26-3-57 rai · 10,757 sq.wah · 43,028 m²", perimeter: "≈ 830 m (est.)",
+    catchment: "outer", tier: "entry",
+    transport: "Bang Bo, Samut Prakan; Bangna-Trad / Motorway corridor south-east of the city",
+    posted: "First seen 16 Nov 2026 (weekly sweep)",
+    competitors: "Samut Prakan estate builders and industrial land-bankers.",
+    detail: "Largest site the register has ever carried — 43,028 m², a quarter larger than the Nong Chok parcel. Technically outside Bangkok in Samut Prakan, like Ratchaphruek is in Nonthaburi; same metro, different province, which matters for permitting. At ฿6,875/m² it is estate scale at near-farmland pricing.",
+    source: { label: "Thailand-Property land", url: "https://www.thailand-property.com/land-for-sale?sort=max_price&page=2" }
+  },
+  {
+    name: "Pinklao 2-rai plot", district: "Bangkok Noi (Pinklao)",
+    price: "฿360M", priceSub: "฿450,000/sq.wah · ฿112,500/m²", perM2: 112500,
+    area: "2 rai · 800 sq.wah · 3,200 m²", perimeter: "≈ 226 m (est.)",
+    catchment: "mid", tier: "ultra",
+    transport: "Pinklao; MRT Blue Line Bang Yi Khan / Sirindhorn and the Pinklao bridge approach",
+    posted: "First seen 16 Nov 2026 (weekly sweep)",
+    competitors: "Pinklao's condo and retail cluster around Central Pinklao.",
+    detail: "Prices like inner city, not like the west side: ฿112,500/m² is 3.75× the Thawi Watthana rate (฿30,000/m²) a few kilometres out, and above the register's Prawet and On Nut plots. Main-road Pinklao frontage commands a premium the surrounding district does not — verify the position before treating the ask as a west-side comparable.",
+    source: { label: "Livinginsider land", url: "https://www.livinginsider.com/en/land-buysell/17" }
+  },
+  {
+    name: "Ekkamai–Ram Inthra frontage plot", district: "Ekkamai–Ram Inthra expressway corridor",
+    price: "≈ ฿132M", priceSub: "฿165,000/sq.wah · ฿41,250/m²", perM2: 41250,
+    area: "≈ 2 rai · 800 sq.wah · 3,200 m²", perimeter: "≈ 226 m (est.)",
+    catchment: "east", tier: "high",
+    transport: "Ekkamai–Ram Inthra expressway frontage; Pink Line to the north",
+    posted: "First seen 16 Nov 2026 (weekly sweep)",
+    competitors: "SC Asset's 95E1 sits on this same expressway corridor.",
+    detail: "Within 9% of the Ekkamai plot's ฿45,000/m² rate tracked two weeks ago — two independent listings on the same corridor agreeing closely, which is the first clean cross-check the register has produced. Expressway frontage at 2-rai scale suits a gated townhome cluster.",
+    source: { label: "Livinginsider land", url: "https://www.livinginsider.com/en/land-buysell/4" }
+  },
+  {
+    name: "Silom Road frontage plot", district: "Bang Rak (Silom)",
+    price: "฿1,830,100/sq.wah", priceSub: "฿457,525/m² · size on request", perM2: 457525,
+    area: "Size on request — wide frontage stated", perimeter: "— (pending size)",
+    catchment: "cbd", tier: "ultra",
+    transport: "Silom Road; BTS Sala Daeng and MRT Si Lom interchange",
+    posted: "First seen 16 Nov 2026 (weekly sweep)",
+    competitors: "Grade-A office and luxury hotel developers; almost no residential land trades here.",
+    detail: "Second-dearest rate on the register after Wireless Road, and 1.8× the ฿1M/sq.wah CBD appraisal ceiling. Silom is an office and hotel market, not a residential one — tracked as the upper bound of Bangkok land pricing rather than as a development candidate.",
+    source: { label: "Dot Property Bang Rak land", url: "https://www.dotproperty.co.th/en/land-for-sale/bangkok/bang-rak" }
+  },
+  {
     name: "Ramkhamhaeng / Krungthep Kreetha zone watch", district: "Bang Kapi–Saphan Sung",
     price: "Zone watch", priceSub: "multiple listings live", perM2: null,
     area: "Various — DDproperty zone page", perimeter: "—",
@@ -1011,12 +1088,19 @@ const COORDS = [
   [13.7060, 100.6820], // Prawet 389 sq.wah
   [13.7430, 100.5560], // Sukhumvit 13
   [13.8870, 100.5750], // Lak Si
+  [13.8480, 100.8750], // Nong Chok 2 rai
+  [13.7220, 100.5850], // Ekkamai
+  [13.8690, 100.6620], // Ramindra 65 estate
+  [13.5540, 100.8450], // Bang Bo, Samut Prakan
+  [13.7780, 100.4760], // Pinklao 2 rai
+  [13.8200, 100.6450], // Ekkamai-Ram Inthra frontage
+  [13.7270, 100.5240], // Silom
   [13.7500, 100.6520]  // Ramkhamhaeng zone watch
 ];
 /* land area in m², same order as PLOTS (null = zone watch, no single parcel) */
-const SQM = [4070, 3180, 200, 1064, 2688, 1672, 972, 394, 464, 1564, 464, 14400, 2248, 392, 34940, 752, 600, 1200, null, 1600, 1564, 1328, 3836, 584, 8088, 317, 1584, 1436, 12296, 3400, 2132, 402, 1096, 1244, 7048, 1602, 2400, 7888, 1632, 1600, 3544, null, null, 1600, 404, null, null, 420, 1380, 1556, 1100, 376, null];
+const SQM = [4070, 3180, 200, 1064, 2688, 1672, 972, 394, 464, 1564, 464, 14400, 2248, 392, 34940, 752, 600, 1200, null, 1600, 1564, 1328, 3836, 584, 8088, 317, 1584, 1436, 12296, 3400, 2132, 402, 1096, 1244, 7048, 1602, 2400, 7888, 1632, 1600, 3544, null, null, 1600, 404, null, null, 420, 1380, 1556, 1100, 376, 3200, null, 21656, 43028, 3200, 3200, null, null];
 PLOTS.forEach((p, i) => { p.lat = COORDS[i][0]; p.lng = COORDS[i][1]; p.sqm = SQM[i]; p.id = "plot-" + i; });
-PLOTS[52].zone = true;
+PLOTS[59].zone = true;
 const gmaps = p => "https://www.google.com/maps/search/?api=1&query=" + p.lat + "," + p.lng;
 const gearth = p => "https://earth.google.com/web/@" + p.lat + "," + p.lng + ",0a,600d,35y,0h,0t,0r";
 
@@ -1080,7 +1164,7 @@ function esc(s) {
   const svg = document.getElementById("mapsvg");
   const NS = "http://www.w3.org/2000/svg";
   const X = lng => 30 + (lng - 100.34) / 0.55 * 880;
-  const Y = lat => 770 - (lat - 13.60) / 0.33 * 740;
+  const Y = lat => 770 - (lat - 13.54) / 0.39 * 740;
   const path = pts => pts.map((p, i) => (i ? "L" : "M") + X(p[1]).toFixed(1) + " " + Y(p[0]).toFixed(1)).join(" ");
   const el = (tag, attrs, text) => {
     const n = document.createElementNS(NS, tag);
