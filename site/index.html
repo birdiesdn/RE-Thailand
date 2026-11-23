@@ -290,15 +290,15 @@
     <p class="eyebrow">RE-Thailand · Acquisition Register</p>
     <h1>Bangkok Land Watch</h1>
     <p class="meta">
-      <strong id="count-all">59</strong> plots + 1 zone watch tracked ·
-      last swept <strong>16 November 2026</strong> ·
+      <strong id="count-all">62</strong> plots + 1 zone watch tracked ·
+      last swept <strong>23 November 2026</strong> ·
       refreshes every Monday 09:00 Bangkok time
     </p>
   </header>
 
   <div class="stats">
-    <div class="stat"><div class="k">Plots on register</div><div class="v">59</div><div class="s">across 4 corridor types, plus the Ramkhamhaeng zone watch</div></div>
-    <div class="stat"><div class="k">Median asking / m²</div><div class="v">฿31,761</div><div class="s">priced plots only (46 of 59)</div></div>
+    <div class="stat"><div class="k">Plots on register</div><div class="v">62</div><div class="s">across 4 corridor types, plus the Ramkhamhaeng zone watch</div></div>
+    <div class="stat"><div class="k">Median asking / m²</div><div class="v">฿31,761</div><div class="s">priced plots only (48 of 62)</div></div>
     <div class="stat"><div class="k">Asking range</div><div class="v">฿3.28M – ฿3.36B</div><div class="s">Min Buri → Wireless Road</div></div>
     <div class="stat"><div class="k">Cheapest per m²</div><div class="v">฿1,488</div><div class="s">Prachasamran Rd, Nong Chok (21-3-35 rai)</div></div>
   </div>
@@ -380,7 +380,7 @@ const PLOTS = [
     transport: "BTS Phrom Phong ≈ 700 m (est.); dual soi access from Sukhumvit 47 & 49",
     posted: "First seen 9 Jul 2026 · re-sighted 2 Nov 2026",
     competitors: "Phrom Phong luxury condo cluster — AP, Sansiri and Japanese-JV towers; the densest ultra-luxury competition in Bangkok.",
-    detail: "Flagship-scale freehold plot in the Japanese-expat / Thai HNW heart of Sukhumvit. Two street entrances ease construction logistics and podium design. Watch item: a Sukhumvit 47 listing now quotes ฿1,350,000/sq.wah, 17% above the ฿1.15M this plot has asked since July. No size was published alongside it, so it may be this parcel re-priced or a different, smaller one on the same soi — worth establishing which before using the old figure as a comparable.",
+    detail: "Flagship-scale freehold plot in the Japanese-expat / Thai HNW heart of Sukhumvit. Two street entrances ease construction logistics and podium design. Watch item: a Sukhumvit 47 listing in Khlong Tan Nuea quotes ฿1,350,000/sq.wah, 17% above the ฿1.15M this plot has asked since July, and states the land is zoned for a high-rise residential building. High-rise zoning is the single most valuable attribute a Sukhumvit parcel can carry, so establish whether it attaches to this parcel or to a different one on the soi before using either figure.",
     source: { label: "Livinginsider land search", url: "https://www.livinginsider.com/searchword_en/Land/Buysell/1/property-listing-land-for-sale.html" }
   },
   {
@@ -1022,6 +1022,39 @@ const PLOTS = [
     source: { label: "Dot Property Bang Rak land", url: "https://www.dotproperty.co.th/en/land-for-sale/bangkok/bang-rak" }
   },
   {
+    name: "Don Mueang plot", district: "Don Mueang (north)",
+    price: "฿39M", priceSub: "฿51,519/sq.wah · ฿12,880/m²", perM2: 12880,
+    area: "1-3-57 rai · 757 sq.wah · 3,028 m²", perimeter: "≈ 220 m (est.)",
+    catchment: "outer", tier: "mid",
+    transport: "Don Mueang; SRT Red Line Don Mueang and the airport / Vibhavadi corridor",
+    posted: "Listed November 2026 (DDproperty)",
+    competitors: "North-corridor townhome and single-house builders along Vibhavadi.",
+    detail: "Nearly 2 rai on the Red Line at ฿12,880/m² — cheaper per m² than the Prawet plot backing the AP project, with commuter rail at the door. Second northern plot after Lak Si, and six times its size. Airport proximity cuts both ways: check the flight path before pricing a residential scheme.",
+    source: { label: "DDproperty Bangkok land", url: "https://www.ddproperty.com/en/land-for-sale/in-bangkok-th10/priced-over-1m-thb" }
+  },
+  {
+    name: "Wong Sawang plot", district: "Bang Sue (Wong Sawang)",
+    price: "On request", priceSub: "freehold, 1.65-rai scale", perM2: null,
+    area: "1-2-60 rai · 660 sq.wah · 2,640 m²", perimeter: "≈ 206 m (est.)",
+    catchment: "mid", tier: "high",
+    transport: "Wong Sawang; MRT Purple Line Wong Sawang and Bang Sue Grand Station nearby",
+    posted: "Listed 7 Nov 2026 (DDproperty)",
+    competitors: "Condo and townhome developers working the Bang Sue Grand Station catchment.",
+    detail: "First Bang Sue plot tracked, and the location is the point: Bang Sue Grand Station is Thailand's largest rail hub, with Purple Line and Red Line interchange. Freehold at 2,640 m² is project scale. Price on request — the fourth sizeable parcel on the register without a number.",
+    source: { label: "DDproperty Bangkok land", url: "https://www.ddproperty.com/en/land-for-sale/in-bangkok-th10/priced-over-1m-thb" }
+  },
+  {
+    name: "Charansanitwong plot", district: "Bangkok Noi (Charansanitwong)",
+    price: "฿250,000/sq.wah", priceSub: "฿62,500/m² · size on request", perM2: 62500,
+    area: "Size on request", perimeter: "— (pending size)",
+    catchment: "mid", tier: "ultra",
+    transport: "Charansanitwong Road; MRT Blue Line runs its length (Bang Khun Non, Fai Chai, Charan 13)",
+    posted: "First seen 23 Nov 2026 (weekly sweep)",
+    competitors: "Blue Line condo developers who moved onto this road after the extension opened.",
+    detail: "Second Bangkok Noi entry after the Pinklao plot, and it asks 56% of Pinklao's rate (฿62,500 vs ฿112,500/m²) on the same side of the river with MRT frontage. The west bank is not uniformly cheap — Blue Line proximity is doing most of the pricing work here.",
+    source: { label: "Hipflat Bangkok land", url: "https://www.hipflat.com/land-for-sale/bangkok" }
+  },
+  {
     name: "Ramkhamhaeng / Krungthep Kreetha zone watch", district: "Bang Kapi–Saphan Sung",
     price: "Zone watch", priceSub: "multiple listings live", perM2: null,
     area: "Various — DDproperty zone page", perimeter: "—",
@@ -1095,12 +1128,15 @@ const COORDS = [
   [13.7780, 100.4760], // Pinklao 2 rai
   [13.8200, 100.6450], // Ekkamai-Ram Inthra frontage
   [13.7270, 100.5240], // Silom
+  [13.9130, 100.5960], // Don Mueang
+  [13.8270, 100.5220], // Wong Sawang, Bang Sue
+  [13.7700, 100.4850], // Charansanitwong
   [13.7500, 100.6520]  // Ramkhamhaeng zone watch
 ];
 /* land area in m², same order as PLOTS (null = zone watch, no single parcel) */
-const SQM = [4070, 3180, 200, 1064, 2688, 1672, 972, 394, 464, 1564, 464, 14400, 2248, 392, 34940, 752, 600, 1200, null, 1600, 1564, 1328, 3836, 584, 8088, 317, 1584, 1436, 12296, 3400, 2132, 402, 1096, 1244, 7048, 1602, 2400, 7888, 1632, 1600, 3544, null, null, 1600, 404, null, null, 420, 1380, 1556, 1100, 376, 3200, null, 21656, 43028, 3200, 3200, null, null];
+const SQM = [4070, 3180, 200, 1064, 2688, 1672, 972, 394, 464, 1564, 464, 14400, 2248, 392, 34940, 752, 600, 1200, null, 1600, 1564, 1328, 3836, 584, 8088, 317, 1584, 1436, 12296, 3400, 2132, 402, 1096, 1244, 7048, 1602, 2400, 7888, 1632, 1600, 3544, null, null, 1600, 404, null, null, 420, 1380, 1556, 1100, 376, 3200, null, 21656, 43028, 3200, 3200, null, 3028, 2640, null, null];
 PLOTS.forEach((p, i) => { p.lat = COORDS[i][0]; p.lng = COORDS[i][1]; p.sqm = SQM[i]; p.id = "plot-" + i; });
-PLOTS[59].zone = true;
+PLOTS[62].zone = true;
 const gmaps = p => "https://www.google.com/maps/search/?api=1&query=" + p.lat + "," + p.lng;
 const gearth = p => "https://earth.google.com/web/@" + p.lat + "," + p.lng + ",0a,600d,35y,0h,0t,0r";
 
@@ -1296,7 +1332,7 @@ function esc(s) {
       </div>
     </div>`;
   }).join("") +
-  `<p class="chart-note">13 further plots are price-on-request (plus the unpriced zone watch) and excluded here — see the register below. Four priced entries quote a rate without a parcel size, so they chart but carry no footprint gauge.</p>`;
+  `<p class="chart-note">14 further plots are price-on-request (plus the unpriced zone watch) and excluded here — see the register below. Six priced entries quote a rate without a parcel size, so they chart but carry no footprint gauge.</p>`;
 })();
 
 /* ---- register ---- */
